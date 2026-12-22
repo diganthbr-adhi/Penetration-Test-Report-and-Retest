@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Assurance",
+  "description": "Sanitized penetration test report, risk register, remediation workspace, and evidence-based retest verification appendix for an authorized security lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
